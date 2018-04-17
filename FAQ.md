@@ -5,7 +5,7 @@ A: It could be due to the mismatch of the locations from 'python' and 'pip'. For
 `Name: visualdl`  
 `Version: 1.0.0`  
 `Summary: Visualize Deep Learning`
-`Home-page: UNKNOWN`  
+`Home-page: UNKNOWN`
 `Author: PaddlePaddle and Echarts team`
 `Author-email: UNKNOWN`
 `License: Apache License`
@@ -14,10 +14,8 @@ A: It could be due to the mismatch of the locations from 'python' and 'pip'. For
 
 But his/her python is actually here:
 
-`
-[develop]$ which python`
-`/Library/Frameworks/Python.framework/Versions/2.7/bin/python
-`
+`[develop]$ which python`
+`/Library/Frameworks/Python.framework/Versions/2.7/bin/python`
 So when running visualdl, the system would look for the visualdl command in `2.7/lib/python2.7/site-packages/`
 
 One hacky solution is to simply copy the installed files at the pip location to the python location:
