@@ -24,6 +24,22 @@ One hacky solution is to simply copy the installed files at the pip location to 
 `cp -r /usr/local/lib/python2.7/site-packages/visualdl /Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/`
 
 
+### Q: I got an 'Abort trap : 6' error while running visualdl, how to fix it?
+A: It is because the system cannot find where 'visualdl' is. If you type `python -c 'import visualdl'`, it should give you a module-not-found error. Try to setup visualdl locally from a conda environment. After installing, `pip show visualdl` should show something like below:
+
+`
+Name: visualdl
+Version: 1.0.0
+Summary: Visualize Deep Learning
+Home-page: UNKNOWN
+Author: PaddlePaddle and Echarts team
+Author-email: UNKNOWN
+License: Apache License
+Location: /Users/<username>/anaconda2/envs/conda_vdl/lib/python2.7/site-packages
+Requires: Pillow, protobuf, Flask, scipy, numpy
+`
+
+
 
 
 
